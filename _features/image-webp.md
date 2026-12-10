@@ -191,4 +191,7 @@ notes_by_num: {
     "2": "Partial. Webmail rendering depends on browser support.",
     "3": "Partial. Does not support animation."
 }
+links: {
+    "WebP, AVIF, SVG and GIF in HTML email: what is safe to send":"https://kokybiskasvetaine.lt/dev/email-image-formats/"
+}
 ---
