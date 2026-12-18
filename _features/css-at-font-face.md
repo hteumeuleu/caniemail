@@ -3,7 +3,7 @@ title: "@font-face"
 description: "`@font-face` in CSS allows to include your own fonts inside an email."
 category: css
 keywords: font face, web fonts, google fonts
-last_test_date: "2023-12-19"
+last_test_date: "2026-12-18"
 test_url: "/tests/css-font-face.html"
 test_results_url: "https://app.emailonacid.com/app/acidtest/veY9MhuhgFeF1ly5crrhTXawfLJSwxgpYi27OElI7iSoc/list"
 stats: {
@@ -18,13 +18,15 @@ stats: {
     },
     gmail: {
         desktop-webmail: {
-            "2019-07":"n #6"
+            "2019-07":"n #6",
+            "2026-12":"n #9"
         },
         ios: {
             "2019-07":"n"
         },
         android: {
-            "2019-07":"n"
+            "2019-07":"n",
+            "2026-12":"n #9"
         },
         mobile-webmail: {
             "2020-02":"n"
@@ -191,7 +193,8 @@ notes_by_num: {
     "5": "Buggy. Elements using a font declared with `@font-face` ignore the font stack and fall back to Times New Roman. Use `mso-generic-font-family` and `mso-font-alt` to control the fallback.",
     "6": "Not supported. Roboto and Google Sans can be used, but only because they're embedded with the webmail's own styles.",
     "7": "Not supported. The `@font-face` declaration is kept but the `src` property is removed.",
-    "8": "Not supported when using a Microsoft email address; outlook, live, hotmail, etc."
+    "8": "Not supported when using a Microsoft email address; outlook, live, hotmail, etc.",
+    "9": "Not supported. Some `unicode-range` notations inside `@font-face`, like `u+a640` or `U+??`, make Gmail drop the whole `<style>` block. Write `U+` in uppercase and start each range with a hex digit (`U+0??`). See [email-bugs #167](https://github.com/hteumeuleu/email-bugs/issues/167)."
 }
 links: {
     "Can I use: @font-face Web fonts":"https://www.caniuse.com/#feat=fontface",
