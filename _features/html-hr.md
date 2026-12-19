@@ -3,7 +3,7 @@ title: "<hr> element"
 description: "HTML horizontal rule"
 category: html
 tags: accessibility
-last_test_date: "2023-09-08"
+last_test_date: "2026-12-19"
 test_url: "/tests/html-hr.html"
 test_results_url: "https://testi.at/proj/e6ndurbxtpz9hz95hp"
 tags: accessibility
@@ -46,7 +46,8 @@ stats: {
             "2013":"y",
             "2016":"y",
             "2019":"y",
-            "2021":"y"
+            "2021":"y",
+            "2026-12":"a #1"
         },
         windows-mail: {
             "2023-09":"y"
@@ -160,6 +161,9 @@ stats: {
             "2023-09": "u"
         }
     }
+}
+notes_by_num: {
+    "1": "Partial. `border` styles are ignored: the rule is drawn thin and grey, and takes about 9px plus its margins."
 }
 links: {
     "Can I use: &lt;hr&gt;":"https://caniuse.com/?search=hr",
