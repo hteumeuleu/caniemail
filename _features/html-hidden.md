@@ -3,7 +3,7 @@ title: "hidden attribute"
 description: "The global HTML `hidden` attribute"
 category: html
 tags: accessibility
-last_test_date: "2024-01-26"
+last_test_date: "2027-01-01"
 test_url: "/tests/html-hidden-attribute.html"
 test_results_url: "https://testi.at/proj/rlpli9r9trvs62rt7p"
 stats: {
@@ -143,7 +143,7 @@ stats: {
     },
     laposte: {
         desktop-webmail: {
-            "2024-01":"u"
+            "2027-01":"a #2"
         }
     },
   gmx: {
@@ -178,7 +178,8 @@ stats: {
   }
 }
 notes_by_num: {
-    "1": "Does not support the unquoted attribute value syntax `<div hidden></div>`"
+    "1": "Does not support the unquoted attribute value syntax `<div hidden></div>`",
+    "2": "Only hides inline elements (tested with `<span>`, `<a>` and `<strong>`). Block and table elements stay visible, except `<div hidden=\"until-found\">` in Chrome."
 }
 links: {
   "MDN: hidden attribute":"https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/hidden",
